@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "extensionId": "org.fleet.postaddcheck",
+  "pages": [
+    {
+      "id": "postaddcheck",
+      "title": "Post-add Check",
+      "route": "/ext/org.fleet.postaddcheck/postaddcheck"
+    }
+  ],
+  "actions": [
+    {
+      "id": "scan-now",
+      "label": "Scan / reannounce now",
+      "target": "global",
+      "primary": true
+    },
+    {
+      "id": "show-status",
+      "label": "Show tracked torrents",
+      "target": "global"
+    }
+  ],
+  "panels": [
+    {
+      "id": "postaddcheck",
+      "title": "Post-add Check",
+      "placement": "settings"
+    }
+  ],
+  "forms": [
+    {
+      "id": "addcheck-settings",
+      "title": "Post-add tracker refresh",
+      "loadMethod": "ext.postaddcheck.getSettings",
+      "submitMethod": "ext.postaddcheck.saveSettings",
+      "fields": [
+        {
+          "name": "enabled",
+          "label": "Enabled",
+          "kind": "boolean",
+          "help": "Master switch for this worker."
+        },
+        {
+          "name": "windowSec",
+          "label": "Track window (seconds after first seen)",
+          "kind": "number",
+          "required": true,
+          "help": "Torrents older than this are no longer reannounced.",
+          "advanced": true
+        },
+        {
+          "name": "intervalSec",
+          "label": "Poll interval (seconds)",
+          "kind": "number",
+          "required": true,
+          "help": "How often the worker wakes up.",
+          "placeholder": "60",
+          "advanced": true
+        },
+        {
+          "name": "maxAttempts",
+          "label": "Max reannounce attempts per torrent",
+          "kind": "number",
+          "required": true,
+          "advanced": true
+        }
+      ],
+      "description": "Watch new adds and flag ones that look wrong before they fill the disk."
+    }
+  ]
+}
