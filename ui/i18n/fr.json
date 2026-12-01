@@ -1,0 +1,16 @@
+{
+  "actions.scan-now.label": "Scanner / réannoncer maintenant",
+  "actions.show-status.label": "Afficher les torrents suivis",
+  "forms.addcheck-settings.description": "Surveille les nouveaux ajouts et signale ceux qui semblent incorrects avant qu’ils ne remplissent le disque.",
+  "forms.addcheck-settings.fields.enabled.help": "Interrupteur principal de ce worker.",
+  "forms.addcheck-settings.fields.enabled.label": "Activé",
+  "forms.addcheck-settings.fields.intervalSec.help": "Fréquence de réveil du worker.",
+  "forms.addcheck-settings.fields.intervalSec.label": "Poll intervalle (secondes)",
+  "forms.addcheck-settings.fields.intervalSec.placeholder": "60",
+  "forms.addcheck-settings.fields.maxAttempts.label": "Tentatives de réannonce max par torrent",
+  "forms.addcheck-settings.fields.windowSec.help": "Les torrents plus anciens ne sont plus réannoncés.",
+  "forms.addcheck-settings.fields.windowSec.label": "Track window (secondes after first seen)",
+  "forms.addcheck-settings.title": "Post-add tracker actualiser",
+  "pages.postaddcheck.title": "Vérification post-ajout",
+  "panels.postaddcheck.title": "Vérification post-ajout"
+}

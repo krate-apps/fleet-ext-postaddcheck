@@ -1,0 +1,16 @@
+{
+  "actions.scan-now.label": "Scan / reannounce now",
+  "actions.show-status.label": "Show tracked torrents",
+  "forms.addcheck-settings.description": "Watch new adds and flag ones that look wrong before they fill the disk.",
+  "forms.addcheck-settings.fields.enabled.help": "Master switch for this worker.",
+  "forms.addcheck-settings.fields.enabled.label": "Enabled",
+  "forms.addcheck-settings.fields.intervalSec.help": "How often the worker wakes up.",
+  "forms.addcheck-settings.fields.intervalSec.label": "Poll interval (seconds)",
+  "forms.addcheck-settings.fields.intervalSec.placeholder": "60",
+  "forms.addcheck-settings.fields.maxAttempts.label": "Max reannounce attempts per torrent",
+  "forms.addcheck-settings.fields.windowSec.help": "Torrents older than this are no longer reannounced.",
+  "forms.addcheck-settings.fields.windowSec.label": "Track window (seconds after first seen)",
+  "forms.addcheck-settings.title": "Post-add tracker refresh",
+  "pages.postaddcheck.title": "Post-add Check",
+  "panels.postaddcheck.title": "Post-add Check"
+}

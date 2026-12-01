@@ -1,72 +1,72 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.postaddcheck",
   "pages": [
     {
       "id": "postaddcheck",
-      "title": "Post-add Check",
+      "title": "pages.postaddcheck.title",
       "route": "/ext/org.fleet.postaddcheck/postaddcheck"
     }
   ],
   "actions": [
     {
       "id": "scan-now",
-      "label": "Scan / reannounce now",
+      "label": "actions.scan-now.label",
       "target": "global",
       "primary": true
     },
     {
       "id": "show-status",
-      "label": "Show tracked torrents",
+      "label": "actions.show-status.label",
       "target": "global"
     }
   ],
   "panels": [
     {
       "id": "postaddcheck",
-      "title": "Post-add Check",
+      "title": "panels.postaddcheck.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "addcheck-settings",
-      "title": "Post-add tracker refresh",
+      "title": "forms.addcheck-settings.title",
       "loadMethod": "ext.postaddcheck.getSettings",
       "submitMethod": "ext.postaddcheck.saveSettings",
       "fields": [
         {
           "name": "enabled",
-          "label": "Enabled",
+          "label": "forms.addcheck-settings.fields.enabled.label",
           "kind": "boolean",
-          "help": "Master switch for this worker."
+          "help": "forms.addcheck-settings.fields.enabled.help"
         },
         {
           "name": "windowSec",
-          "label": "Track window (seconds after first seen)",
+          "label": "forms.addcheck-settings.fields.windowSec.label",
           "kind": "number",
           "required": true,
-          "help": "Torrents older than this are no longer reannounced.",
+          "help": "forms.addcheck-settings.fields.windowSec.help",
           "advanced": true
         },
         {
           "name": "intervalSec",
-          "label": "Poll interval (seconds)",
+          "label": "forms.addcheck-settings.fields.intervalSec.label",
           "kind": "number",
           "required": true,
-          "help": "How often the worker wakes up.",
-          "placeholder": "60",
+          "help": "forms.addcheck-settings.fields.intervalSec.help",
+          "placeholder": "forms.addcheck-settings.fields.intervalSec.placeholder",
           "advanced": true
         },
         {
           "name": "maxAttempts",
-          "label": "Max reannounce attempts per torrent",
+          "label": "forms.addcheck-settings.fields.maxAttempts.label",
           "kind": "number",
           "required": true,
           "advanced": true
         }
       ],
-      "description": "Watch new adds and flag ones that look wrong before they fill the disk."
+      "description": "forms.addcheck-settings.description"
     }
   ]
 }
